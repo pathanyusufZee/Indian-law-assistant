@@ -1,0 +1,71 @@
+{
+  "378": {
+    "title": "Theft",
+    "description": "Taking movable property dishonestly without consent",
+    "punishment": "Imprisonment up to 3 years or fine or both",
+    "keywords": [
+      "theft",
+      "steal",
+      "stolen"
+    ],
+    "situations": [
+      "phone stolen",
+      "wallet stolen",
+      "bike theft",
+      "snatching in public"
+    ],
+    "simple_explanation": "Theft means taking movable property dishonestly without consent.",
+    "case_example": "Taking someone\u2019s phone from their bag without consent is theft.",
+    "case_example_2": "Removing cash secretly from a wallet amounts to theft."
+  },
+  "420": {
+    "title": "Cheating",
+    "description": "Dishonestly inducing delivery of property",
+    "punishment": "Imprisonment up to 7 years and fine",
+    "keywords": [
+      "cheating",
+      "fraud",
+      "scam"
+    ],
+    "situations": [
+      "online scam",
+      "fake job offer",
+      "investment fraud"
+    ],
+    "simple_explanation": "Cheating means dishonestly inducing delivery of property.",
+    "case_example": "Taking money by promising a fake job is cheating.",
+    "case_example_2": "Running a fake investment scheme attracts IPC 420."
+  },
+  "406": {
+    "title": "Criminal breach of trust",
+    "description": "Dishonest misuse of entrusted property",
+    "punishment": "Imprisonment up to 3 years or fine or both",
+    "keywords": [
+      "breach of trust",
+      "misuse money"
+    ],
+    "situations": [
+      "money not returned",
+      "employee misused funds"
+    ],
+    "simple_explanation": "Criminal breach of trust means dishonest misuse of entrusted property.",
+    "case_example": "Using company money for personal use is breach of trust.",
+    "case_example_2": "Not returning entrusted funds attracts IPC 406."
+  },
+  "506": {
+    "title": "Criminal intimidation",
+    "description": "Threatening a person with injury",
+    "punishment": "Imprisonment up to 2 years or fine or both",
+    "keywords": [
+      "threat",
+      "intimidation"
+    ],
+    "situations": [
+      "death threat",
+      "blackmail threat"
+    ],
+    "simple_explanation": "Criminal intimidation means threatening a person with injury.",
+    "case_example": "Threatening someone to force action is criminal intimidation.",
+    "case_example_2": "Sending threatening messages attracts IPC 506."
+  }
+}

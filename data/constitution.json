@@ -1,0 +1,49 @@
+{
+  "14": {
+    "title": "Right to Equality",
+    "description": "Right to Equality",
+    "keywords": [
+      "right",
+      "to",
+      "equality"
+    ],
+    "situations": [
+      "discrimination",
+      "unequal treatment"
+    ],
+    "simple_explanation": "Everyone is equal before law.",
+    "case_example": "Unequal government treatment violates Article 14."
+  },
+  "19": {
+    "title": "Freedom of Speech",
+    "description": "Freedom of Speech",
+    "keywords": [
+      "freedom",
+      "of",
+      "speech"
+    ],
+    "situations": [
+      "freedom of speech",
+      "peaceful protest"
+    ],
+    "simple_explanation": "Citizens can express opinions freely.",
+    "case_example": "Peaceful criticism of government is protected."
+  },
+  "21": {
+    "title": "Right to Life and Liberty",
+    "description": "Right to Life and Liberty",
+    "keywords": [
+      "right",
+      "to",
+      "life",
+      "and",
+      "liberty"
+    ],
+    "situations": [
+      "illegal detention",
+      "privacy violation"
+    ],
+    "simple_explanation": "Right to live with dignity.",
+    "case_example": "Illegal detention violates Article 21."
+  }
+}

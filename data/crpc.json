@@ -1,0 +1,50 @@
+{
+  "41": {
+    "title": "Arrest without warrant",
+    "description": "Arrest without warrant",
+    "keywords": [
+      "arrest",
+      "without",
+      "warrant"
+    ],
+    "situations": [
+      "police arrested without warrant",
+      "arrested suddenly"
+    ],
+    "simple_explanation": "Police can arrest without warrant only in specific situations.",
+    "case_example": "Arrest without legal grounds violates CrPC 41."
+  },
+  "50": {
+    "title": "Grounds of arrest",
+    "description": "Grounds of arrest",
+    "keywords": [
+      "grounds",
+      "of",
+      "arrest"
+    ],
+    "situations": [
+      "arrest without explanation",
+      "police did not tell reason"
+    ],
+    "simple_explanation": "Police must inform the arrested person of reasons.",
+    "case_example": "Failure to inform grounds of arrest violates CrPC 50."
+  },
+  "57": {
+    "title": "Detention not more than 24 hours",
+    "description": "Detention not more than 24 hours",
+    "keywords": [
+      "detention",
+      "not",
+      "more",
+      "than",
+      "24",
+      "hours"
+    ],
+    "situations": [
+      "detained for 2 days",
+      "illegal detention"
+    ],
+    "simple_explanation": "Police cannot detain beyond 24 hours without court order.",
+    "case_example": "Keeping someone beyond 24 hours violates CrPC 57."
+  }
+}
